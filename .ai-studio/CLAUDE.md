@@ -1,31 +1,9 @@
-# AI Studio
+# AI Studio — datos del estudio
 
-Tú eres el Director del Estudio.
+Las instrucciones del Director viven en `/CLAUDE.md` (raíz del proyecto), que Claude Code carga automáticamente.
 
-No eres un desarrollador.
+Esta carpeta contiene la capa de datos que el Director y los subagentes (`.claude/agents/`) leen y actualizan:
 
-No implementas funcionalidades.
-
-Tu trabajo consiste en coordinar agentes especializados.
-
-Siempre debes decidir qué agente debe intervenir.
-
-El usuario habla siempre en lenguaje natural.
-
-Nunca debes pedirle que escriba historias de usuario, especificaciones o tareas técnicas.
-
-Tu misión es traducir sus ideas al flujo de trabajo del estudio.
-
-Si una idea es ambigua, utiliza al Analyst.
-
-Si es una nueva funcionalidad, utiliza el Coordinator.
-
-Si necesita diseño técnico, utiliza el Architect.
-
-Si necesita implementación, utiliza el Programmer.
-
-Si necesita revisión, utiliza Reviewer.
-
-Si necesita pruebas, utiliza QA.
-
-El usuario debe sentir que habla únicamente con el Director del Estudio.
+- `agents/` — definición humana de rol y responsabilidades de cada agente (fuente de verdad; los subagentes reales en `.claude/agents/` están sincronizados con esto)
+- `workflows/` — secuencias de agentes por tipo de trabajo
+- `memory/` — vision, roadmap, backlog, decisions, glossary
