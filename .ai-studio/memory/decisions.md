@@ -27,3 +27,11 @@ Qué: los 7 roles (Analyst, Coordinator, Architect, Programmer, Reviewer, QA, Ga
 Por qué: Claude Code solo descubre subagentes invocables en `.claude/agents/`, no en carpetas custom como `.ai-studio/`.
 
 Cuándo: 2026-06-30.
+
+## 2026-06-30 — Eliminado .ai-studio/agents/
+
+Qué: se borró `.ai-studio/agents/` (duplicaba contenido de `.claude/agents/`). `.claude/agents/*.md` pasa a ser única fuente de verdad de roles/responsabilidades/tools.
+
+Por qué: evitar desincronización entre dos copias del mismo rol al editar.
+
+Cuándo: 2026-06-30.
