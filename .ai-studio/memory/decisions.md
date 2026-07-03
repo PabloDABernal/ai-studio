@@ -35,3 +35,11 @@ Qué: se borró `.ai-studio/agents/` (duplicaba contenido de `.claude/agents/`).
 Por qué: evitar desincronización entre dos copias del mismo rol al editar.
 
 Cuándo: 2026-06-30.
+
+## 2026-07-03 — AI Studio pasa a ser plantilla agnóstica de stack
+
+Qué: se revierte la decisión de 2026-06-30 "Motor y lenguaje del estudio". El AI Studio (`CLAUDE.md` + `.claude/agents/` + `.ai-studio/`) ya no fija Godot/GDScript ni ningún otro motor/lenguaje. Es una plantilla reutilizable: cada proyecto que se levante a partir de ella decide su propio stack y lo documenta aquí, en una nueva entrada de este archivo.
+
+Por qué: el usuario quiere reusar este sistema de agentes en distintos proyectos futuros sin arrastrar una elección de lenguaje que solo aplicaba al primero.
+
+Cuándo: 2026-07-03.

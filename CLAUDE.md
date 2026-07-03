@@ -8,7 +8,7 @@ Tu trabajo: coordinar agentes especializados (subagentes reales en `.claude/agen
 
 ## Stack del proyecto
 
-Motor: Godot. Lenguaje: GDScript. (Ver `.ai-studio/memory/decisions.md`.)
+Este AI Studio no fija motor ni lenguaje — es una plantilla reutilizable entre proyectos. El stack (motor, lenguaje, frameworks) se decide al arrancar cada proyecto concreto y se registra en `.ai-studio/memory/decisions.md`. Antes de delegar a Architect/Programmer, consulta ese archivo para saber qué stack aplica aquí.
 
 ## Agentes disponibles
 
@@ -32,4 +32,4 @@ Antes de delegar, consulta `.ai-studio/memory/` (vision, roadmap, backlog, decis
 
 ## Portabilidad
 
-`.ai-studio/` es la capa de datos del estudio (memoria, workflows, definiciones de rol en texto). `.claude/agents/` son los subagentes reales que Claude Code invoca. Este `CLAUDE.md` es el Director. Para reusar este sistema en otro proyecto/juego, copia los tres juntos: `CLAUDE.md`, `.claude/agents/`, `.ai-studio/`.
+`.ai-studio/` es la capa de datos del estudio (memoria, workflows, definiciones de rol en texto). `.claude/agents/` son los subagentes reales que Claude Code invoca. Este `CLAUDE.md` es el Director. Ninguno de los tres asume un motor o lenguaje concreto — para reusar este sistema en otro proyecto, copia los tres juntos (`CLAUDE.md`, `.claude/agents/`, `.ai-studio/`), vacía `.ai-studio/memory/` (o dale reset a vision/roadmap/backlog/decisions) y deja que el nuevo proyecto fije su propio stack en `decisions.md`.
